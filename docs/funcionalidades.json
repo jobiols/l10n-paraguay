@@ -1,0 +1,34 @@
+{
+  "proyecto": "l10n-paraguay",
+  "funcionalidades": {
+    "Localización base": {
+      "descripcion": "Datos base de Paraguay: formato de dirección, departamentos, ciudades, barrios y tipos de identificación (RUC/Cédula) con validación stdnum.",
+      "modulos": ["l10n_py_base"]
+    },
+    "Contabilidad": {
+      "descripcion": "Plan de cuentas paraguayo y extensiones contables: tipos de documento, secuencias de autorización y configuración de diarios.",
+      "modulos": ["l10n_py", "l10n_py_account"]
+    },
+    "Facturación electrónica": {
+      "descripcion": "Facturación electrónica: módulo base (documentos electrónicos, logs, cancelación, inutilización de numeración, transporte, reporte KUDE) y conector directo SIFEN.",
+      "modulos": ["l10n_py_edi_base", "l10n_py_edi_sifen"]
+    },
+    "Libros DNIT": {
+      "descripcion": "Registro de comprobantes de Ventas/Compras/Ingresos/Egresos según RG 90/2021.",
+      "modulos": ["l10n_py_libros"]
+    },
+    "Régimen de Maquila": {
+      "descripcion": "Régimen de maquila (Ley 7547/2025): programas, coeficientes de BOM y VAN, desperdicios, admisión temporal, exportación, garantías y reportes CNIME/SIMEX.",
+      "modulos": [
+        "l10n_py_maquila_base",
+        "l10n_py_maquila_mrp",
+        "l10n_py_maquila_ops",
+        "l10n_py_maquila_report"
+      ]
+    }
+  },
+  "excluidos": [],
+  "_meta": {
+    "last_documented_commit": "c51fe3d4e7e95e7a49c0b3fec244b69345c566ee"
+  }
+}
